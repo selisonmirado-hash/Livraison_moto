@@ -92,7 +92,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant |Mirado| fait | ..|
+| [x] | 1. Liste par jour des motos et du livreur correspondant |Mirado| fait | |
 | [x] | 1.a Colonne « kilomètres effectués » | Ny Fitiavanarimanana|fait | |
 | [x] | 1.b Colonne « montant recette » | Mirado| fait | |
 | [x] | 1.c Colonne « montant carburant » | Mirado|fait | |
@@ -154,7 +154,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| | | | |
+| 14/12/26|0 a 4 |Difficile | 5 |
 | | | | |
 | | | | |
 
