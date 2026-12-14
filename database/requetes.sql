@@ -55,6 +55,7 @@ ORDER BY
     jour;
 
 
+--Tournées les plus rentables par jour
 WITH tournees_classees AS (
     SELECT
         t.id AS id_tournee,
@@ -76,7 +77,7 @@ WITH tournees_classees AS (
     JOIN zone z ON t.id_zone = z.id
 )
 
---Tournées les plus rentables par jour
+
 SELECT
     jour,
     id_tournee,
