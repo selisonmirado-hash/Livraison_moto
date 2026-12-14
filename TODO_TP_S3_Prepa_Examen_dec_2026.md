@@ -92,13 +92,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant |Mirado| fait | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant |Mirado| fait | ..|
 | [x] | 1.a Colonne « kilomètres effectués » | Ny Fitiavanarimanana|fait | |
 | [x] | 1.b Colonne « montant recette » | Mirado| fait | |
 | [x] | 1.c Colonne « montant carburant » | Mirado|fait | |
 | [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant |Mirado|fait | |
 | [x] | 3. Total du montant bénéfice par jour |Ny Fitiavanarimanana |fait | |
-| [x] | 4. Tournées les plus rentables par jour |Ny Fitiavanarimanana |fait | |
+| [x] | 4. Tournées les plus rentables par jour |Ny Fitiavanarimanana|fait | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
