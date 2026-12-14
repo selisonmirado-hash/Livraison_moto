@@ -154,7 +154,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| 14/12/26|0 a 4 |moyen | 5 |
+| 14/12/26|0 a 4 |Difficile | 5 |
 | | | | |
 | | | | |
 
