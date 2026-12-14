@@ -1,4 +1,4 @@
-CREATE DATABASE livraison;
+CREATE DATABASE IF NOT EXISTS livraison;
 USE livraison;
 CREATE TABLE livreur (
     id INT AUTO_INCREMENT PRIMARY KEY,
