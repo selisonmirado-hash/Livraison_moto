@@ -1,3 +1,6 @@
+les Datetime ont des heur et date
+ 
+
 create database
 
 ##Table livreur :
