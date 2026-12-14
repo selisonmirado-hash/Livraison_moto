@@ -28,3 +28,7 @@ $router->group('', function(Router $router) use ($app) {
 	});
 	
 }, [ SecurityHeadersMiddleware::class ]);
+$router->get('/livraison', function() use ($app) {
+	$app->db()->query('SELECT 1');
+	echo 'Connexion OK';
+});

@@ -100,3 +100,10 @@ if (Debugger::$showBar === true && php_sapi_name() !== 'cli') {
 // $app->register('redis', Redis::class, [ $config['redis']['host'], $config['redis']['port'] ]);
 
 // Add more service registrations below as needed
+$db = $config['database'];
+$app->register('db', PDO::class, [
+    "mysql:host={$db['host']};dbname={$db['dbname']};charset=utf8mb4",
+    $db['user'],
+    $db['password'],
+    [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+]);
