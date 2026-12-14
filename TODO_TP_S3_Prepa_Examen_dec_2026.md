@@ -15,13 +15,13 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : RANDRO SELISON, Mirado | |
-| Étudiant 1 : ETU004667 | |
-| Étudiant 1 : selisonmirado-hash | |
-| Étudiant 2 : RAZAFIMANDIMBY, Ny Fitiavanarimanana | |
-| Étudiant 2 : ETU004885 | |
-| Étudiant 2 : NyFitiavana | |
-| SGBD choisi : Mysql | |
+| Étudiant 1  | RANDRO SELISON Mirado |
+| Étudiant 1  |ETU004667 |
+| Étudiant 1  | selisonmirado-hash|
+| Étudiant 2   |RAZAFIMANDIMBY Ny Fitiavanarimanana |
+| Étudiant 2   |ETU004885 |
+| Étudiant 2   | NyFitiavana |
+| SGBD choisi  | MySQL |
 | Lien du dépôt Git | https://github.com/selisonmirado-hash/Livraison_moto |
 | Date de dernière mise à jour | 14 decembre 2026|
 
