@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant |Mirado | Fait | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mirado| Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mirado| Fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée |Mirado| fait | |
 | [x] | Répartition des tâches entre les deux membres du binôme | Mirado| Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin |Ny Fitiavana | Fait| |
 
