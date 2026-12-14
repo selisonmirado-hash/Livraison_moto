@@ -1,6 +1,6 @@
 USE livraison;
 
---Liste par jour des motos et du livreur correspondant
+-- Liste par jour des motos et du livreur correspondant
 SELECT
     DATE(t.date_debut) AS jour,
     m.immatriculation AS moto,
@@ -25,7 +25,7 @@ ORDER BY
     livreur;
 
 
---Total du montant bénéfice par jour
+-- Total du montant bénéfice par moto
 SELECT
     m.id AS id_moto,
     m.immatriculation AS moto,
@@ -42,7 +42,7 @@ ORDER BY
 
 
 
---Total du montant bénéfice par jour
+-- Total du montant bénéfice par jour
 SELECT
     DATE(t.date_debut) AS jour,
     SUM(t.frais_livraison) AS total_recette,
@@ -53,9 +53,8 @@ GROUP BY
     DATE(t.date_debut)
 ORDER BY
     jour;
-
-
-WITH tournees_classees AS (
+-- Tournees les plus rentables par jour
+CREATE OR REPLACE VIEW tournees_classees AS (
     SELECT
         t.id AS id_tournee,
         DATE(t.date_debut) AS jour,
@@ -74,9 +73,8 @@ WITH tournees_classees AS (
     JOIN moto m ON t.id_moto = m.id
     JOIN livreur l ON t.id_livreur = l.id
     JOIN zone z ON t.id_zone = z.id
-)
+);
 
---Tournées les plus rentables par jour
 SELECT
     jour,
     id_tournee,
