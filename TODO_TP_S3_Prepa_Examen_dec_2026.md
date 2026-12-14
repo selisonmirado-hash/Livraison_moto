@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [x] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [x] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [x] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Ny Fitiavanarimanana| fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |Ny Fitiavanarimanana | fait | |
+| [x] | Modèle logique de données (MLD) rédigé |Ny Fitiavanarimanana | fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |Ny Fitiavanarimanana | fait| |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |Ny Fitiavanarimanana | fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Ny Fitiavanarimanana | fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) |Ny Fitiavanarimanana |fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Ny Fitiavanarimanana | fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
