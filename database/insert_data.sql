@@ -1,6 +1,6 @@
 USE livraison;
 
-INSERT INTO livreurs (nom, prenom) VALUES
+INSERT INTO livreur (nom, prenom) VALUES
 ('Rakoto', 'Jean'),
 ('Randria', 'Mamy'),
 ('Rabe', 'Hery'),
