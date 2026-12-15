@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -6,7 +7,7 @@
     <title>Saisie d'une tournée</title>
 </head>
 <body>
-    <h1>Formulaire</h1>
+    <h1>Formulaire de tournee</h1>
 
     <form action="/tournees" method="post">
         <table border="1">
@@ -14,8 +15,9 @@
                 <td><label for="id_livreur">Livreur</label></td>
                 <td>
                     <select name="id_livreur" id="id_livreur" required>
-                        <option value="1">Rakoto Jean</option>
-                        <option value="2">Randria Mamy</option>
+                        <?php foreach ($livreurs as $l) { ?>
+                            <option value="<?= $l['id'] ?>"><?= $l['nom'] . ' ' . $l['prenom'] ?></option>
+                        <?php } ?>
                     </select>
                 </td>
             </tr>
@@ -23,8 +25,9 @@
                 <td><label for="id_moto">Moto</label></td>
                 <td>
                     <select name="id_moto" id="id_moto" required>
-                        <option value="1">1234 TBA</option>
-                        <option value="2">5678 TBD</option>
+                        <?php foreach ($motos as $m) { ?>
+                            <option value="<?= $m['id'] ?>"><?= $m['immatriculation'] ?></option>
+                        <?php } ?>
                     </select>
                 </td>
             </tr>
@@ -32,8 +35,9 @@
                 <td><label for="id_zone">Zone</label></td>
                 <td>
                     <select name="id_zone" id="id_zone" required>
-                        <option value="1">Soarano → Analakely</option>
-                        <option value="2">Soarano → Ivandry</option>
+                        <?php foreach ($zones as $z) { ?>
+                            <option value="<?= $z['id'] ?>"><?= $z['depot_depart'] . ' -> ' . $z['zone_livraison'] ?></option>
+                        <?php } ?>
                     </select>
                 </td>
             </tr>
