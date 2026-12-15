@@ -1,17 +1,17 @@
 CREATE DATABASE IF NOT EXISTS livraison;
 USE livraison;
-CREATE TABLE livreurs (
+CREATE TABLE livreur (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nom VARCHAR(100) NOT NULL,
     prenom VARCHAR(100) NOT NULL
 );
 
-CREATE TABLE motos (
+CREATE TABLE moto (
     id INT AUTO_INCREMENT PRIMARY KEY,
     immatriculation VARCHAR(20) NOT NULL UNIQUE
 );
 
-CREATE TABLE zones (
+CREATE TABLE zone (
     id INT AUTO_INCREMENT PRIMARY KEY,
     depot_depart VARCHAR(100) NOT NULL,
     zone_livraison VARCHAR(100) NOT NULL,
@@ -19,7 +19,7 @@ CREATE TABLE zones (
     UNIQUE (depot_depart, zone_livraison)
 );
 
-CREATE TABLE tournees (
+CREATE TABLE tournee (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_livreur INT NOT NULL,
     id_moto INT NOT NULL,
@@ -34,7 +34,7 @@ CREATE TABLE tournees (
     CHECK (date_fin > date_debut)
 );
 
-CREATE TABLE pannes (
+CREATE TABLE panne (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_moto INT NOT NULL,
     date_debut DATETIME NOT NULL,
