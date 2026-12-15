@@ -31,16 +31,23 @@ class LivraisonController
     {
         $d = $this->app->request()->data;
 
-        $this->model->save(
-            $d->id_livreur,
-            $d->id_moto,
-            $d->id_zone,
-            $d->date_debut,
-            $d->date_fin,
-            $d->frais_livraison,
-            $d->montant_carburant
-        );
+        if (strtotime($d->date_fin) <= strtotime($d->date_debut)) {
+            $message = 'Erreur : la fin doit être après le début.';
+        } elseif ($this->model->livreurChangeMoto($d->id_livreur, $d->id_moto, $d->date_debut, $d->date_fin)) {
+            $message = 'Erreur : ce livreur ne peut pas changer de moto en cours de tournée.';
+        } else {
+            $this->model->save(
+                $d->id_livreur,
+                $d->id_moto,
+                $d->id_zone,
+                $d->date_debut,
+                $d->date_fin,
+                $d->frais_livraison,
+                $d->montant_carburant
+            );
+            $message = 'Tournée enregistrée';
+        }
 
-        $this->app->redirect('/?message=' . urlencode('Tournée enregistrée'));
+        $this->app->redirect('/?message=' . urlencode($message));
     }
 }

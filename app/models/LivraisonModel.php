@@ -35,6 +35,16 @@ class LivraisonModel
         );
         return $st->execute([$idLivreur, $idMoto, $idZone, $debut, $fin, $recette, $carburant]);
     }
+    public function livreurChangeMoto(int $idLivreur, int $idMoto, string $debut, string $fin): bool
+    {
+        $st = $this->db->prepare(
+            "SELECT COUNT(*) FROM tournees
+         WHERE id_livreur = ? AND id_moto <> ?
+           AND date_debut < ? AND ? < date_fin"
+        );
+        $st->execute([$idLivreur, $idMoto, $fin, $debut]);
+        return $st->fetchColumn() > 0;
+    }
 
 }
 
