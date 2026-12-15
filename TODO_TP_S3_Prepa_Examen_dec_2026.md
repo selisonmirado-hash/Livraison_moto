@@ -82,10 +82,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | Mirado| Fait | |
+| [x] | Formulaire de saisie : date et heure de fin | Mirado| Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) |Mirado | Fait | |
+| [x] | Formulaire de saisie : montant du carburant |Mirado | Fait | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité
