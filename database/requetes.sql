@@ -12,7 +12,7 @@ SELECT
 FROM tournees t
 JOIN motos m ON t.id_moto = m.id
 JOIN livreurs l ON t.id_livreur = l.id
-JOIN zone z ON t.id_zone = z.id
+JOIN zones z ON t.id_zone = z.id
 GROUP BY
     DATE(t.date_debut),
     m.id,
@@ -25,9 +25,7 @@ ORDER BY
     moto,
     livreur;
 
-
 -- Total du montant bénéfice par moto
-
 SELECT
     m.id AS id_moto,
     m.immatriculation AS moto,
@@ -42,8 +40,6 @@ GROUP BY
 ORDER BY
     total_benefice DESC;
 
-
-
 -- Total du montant bénéfice par jour
 SELECT
     DATE(t.date_debut) AS jour,
@@ -56,9 +52,7 @@ GROUP BY
 ORDER BY
     jour;
 
-
 -- Tournees les plus rentables par jour
-
 CREATE OR REPLACE VIEW tournees_classees AS (
     SELECT
         t.id AS id_tournee,
@@ -77,7 +71,7 @@ CREATE OR REPLACE VIEW tournees_classees AS (
     FROM tournees t
     JOIN motos m ON t.id_moto = m.id
     JOIN livreurs l ON t.id_livreur = l.id
-    JOIN zone z ON t.id_zone = z.id
+    JOIN zones z ON t.id_zone = z.id
 );
 
 SELECT

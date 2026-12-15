@@ -6,13 +6,11 @@ INSERT INTO livreurs (nom, prenom) VALUES
 ('Rabe', 'Hery'),
 ('Andriamampianina', 'Fanja');
 
-
 INSERT INTO motos (immatriculation) VALUES
 ('1234 TBA'),
 ('5678 TBD'),
 ('9012 TBE'),
 ('3456 TBF');
-
 
 INSERT INTO zones (depot_depart, zone_livraison, distance_km) VALUES
 ('Soarano', 'Analakely', 1.80),
@@ -25,7 +23,6 @@ INSERT INTO config_salaire (pourcentage_sup, pourcentage_inf, date_modification)
 (20.00, 15.00, '2026-10-01'),
 (22.00, 16.00, '2026-11-01');
 
-
 INSERT INTO versement_min (id_moto, montant_versement_min, date_modification) VALUES
 (1, 25000.00, '2026-10-01'),
 (2, 25000.00, '2026-10-01'),
@@ -33,25 +30,20 @@ INSERT INTO versement_min (id_moto, montant_versement_min, date_modification) VA
 (4, 25000.00, '2026-10-01'),
 (1, 28000.00, '2026-11-01');
 
-
 INSERT INTO pannes (id_moto, date_debut, date_fin) VALUES
-(2, '2026-10-29 14:30:00', '2026-11-03 10:00:00'), 
+(2, '2026-10-29 14:30:00', '2026-11-03 10:00:00'),
 (1, '2026-10-12 09:00:00', '2026-10-12 17:30:00'),
-(4, '2026-11-15 08:15:00', NULL);                 
-
+(4, '2026-11-15 08:15:00', NULL);
 
 INSERT INTO tournees (id_livreur, id_moto, id_zone, date_debut, date_fin, frais_livraison, montant_carburant) VALUES
-
 (1, 1, 1, '2026-10-05 08:00:00', '2026-10-05 09:15:00', 18000.00, 4000.00),
 (1, 1, 3, '2026-10-05 09:30:00', '2026-10-05 10:45:00', 15000.00, 3000.00),
 (2, 2, 2, '2026-10-05 08:30:00', '2026-10-05 10:30:00', 32000.00, 8500.00),
 (3, 3, 4, '2026-10-05 10:00:00', '2026-10-05 12:00:00', 38000.00, 10000.00),
 
-
 (1, 3, 2, '2026-10-18 08:15:00', '2026-10-18 10:00:00', 30000.00, 8000.00),
 (4, 4, 1, '2026-10-18 09:00:00', '2026-10-18 10:15:00', 16000.00, 3500.00),
 (4, 4, 5, '2026-10-18 14:00:00', '2026-10-18 16:15:00', 45000.00, 12000.00),
-
 
 (1, 1, 2, '2026-11-06 08:00:00', '2026-11-06 09:45:00', 34000.00, 8500.00),
 (2, 3, 1, '2026-11-06 08:30:00', '2026-11-06 09:40:00', 17000.00, 3800.00),

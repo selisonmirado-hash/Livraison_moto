@@ -9,15 +9,15 @@ class LivraisonModel
 
     public function getAllLivreurs(): array
     {
-        return $this->db->query('select * from livreur')->fetchAll();
+        return $this->db->query('select * from livreurs')->fetchAll();
     }
     public function getAllZones(): array
     {
-        return $this->db->query('select * from zone')->fetchAll();
+        return $this->db->query('select * from zones')->fetchAll();
     }
     public function getAllMotos(): array
     {
-        return $this->db->query('select * from moto')->fetchAll();
+        return $this->db->query('select * from motos')->fetchAll();
     }
     public function save(
         int $idLivreur,
@@ -29,7 +29,7 @@ class LivraisonModel
         float $carburant
     ): bool {
         $st = $this->db->prepare(
-            "INSERT INTO tournee
+            "INSERT INTO tournees
             (id_livreur, id_moto, id_zone, date_debut, date_fin, frais_livraison, montant_carburant)
          VALUES (?,?,?,?,?,?,?)"
         );
