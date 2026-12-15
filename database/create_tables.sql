@@ -7,12 +7,12 @@ CREATE TABLE livreurs (
     prenom VARCHAR(100) NOT NULL
 );
 
-CREATE TABLE moto (
+CREATE TABLE motos (
     id INT AUTO_INCREMENT PRIMARY KEY,
     immatriculation VARCHAR(20) NOT NULL UNIQUE
 );
 
-CREATE TABLE zone (
+CREATE TABLE zones (
     id INT AUTO_INCREMENT PRIMARY KEY,
     depot_depart VARCHAR(100) NOT NULL,
     zone_livraison VARCHAR(100) NOT NULL,
@@ -20,7 +20,7 @@ CREATE TABLE zone (
     UNIQUE (depot_depart, zone_livraison)
 );
 
-CREATE TABLE tournee (
+CREATE TABLE tournees (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_livreur INT NOT NULL,
     id_moto INT NOT NULL,
@@ -35,7 +35,7 @@ CREATE TABLE tournee (
     CHECK (date_fin > date_debut)
 );
 
-CREATE TABLE panne (
+CREATE TABLE pannes (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_moto INT NOT NULL,
     date_debut DATETIME NOT NULL,
