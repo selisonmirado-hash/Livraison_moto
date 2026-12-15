@@ -15,13 +15,13 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : RANDRO SELISON, Mirado | |
-| Étudiant 1 : ETU004667 | |
-| Étudiant 1 : selisonmirado-hash | |
-| Étudiant 2 : RAZAFIMANDIMBY, Ny Fitiavanarimanana | |
-| Étudiant 2 : ETU004885 | |
-| Étudiant 2 : NyFitiavana | |
-| SGBD choisi : Mysql | |
+| Étudiant 1  | RANDRO SELISON Mirado |
+| Étudiant 1  |ETU004667 |
+| Étudiant 1  | selisonmirado-hash|
+| Étudiant 2   |RAZAFIMANDIMBY Ny Fitiavanarimanana |
+| Étudiant 2   |ETU004885 |
+| Étudiant 2   | NyFitiavana |
+| SGBD choisi  | MySQL |
 | Lien du dépôt Git | https://github.com/selisonmirado-hash/Livraison_moto |
 | Date de dernière mise à jour | 14 decembre 2026|
 
@@ -29,11 +29,11 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
+| 0. Préparation | 6 / 6 |
+| 1. Conception de la base | 8 / 8 |
+| 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
+| 4. Requêtes : bénéfices et rentabilité |7 / 7 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
@@ -82,10 +82,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | Mirado| Fait | |
+| [x] | Formulaire de saisie : date et heure de fin | Mirado| Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) |Mirado | Fait | |
+| [x] | Formulaire de saisie : montant du carburant |Mirado | Fait | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité
