@@ -1,6 +1,7 @@
 CREATE DATABASE IF NOT EXISTS livraison;
 USE livraison;
-CREATE TABLE livreur (
+
+CREATE TABLE livreurs (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nom VARCHAR(100) NOT NULL,
     prenom VARCHAR(100) NOT NULL
@@ -28,9 +29,9 @@ CREATE TABLE tournee (
     date_fin DATETIME NOT NULL,
     frais_livraison DECIMAL(12,2) NOT NULL,
     montant_carburant DECIMAL(12,2) NOT NULL,
-    FOREIGN KEY (id_livreur) REFERENCES livreur(id),
-    FOREIGN KEY (id_moto) REFERENCES moto(id),
-    FOREIGN KEY (id_zone) REFERENCES zone(id),
+    FOREIGN KEY (id_livreur) REFERENCES livreurs(id),
+    FOREIGN KEY (id_moto) REFERENCES motos(id),
+    FOREIGN KEY (id_zone) REFERENCES zones(id),
     CHECK (date_fin > date_debut)
 );
 
@@ -39,7 +40,7 @@ CREATE TABLE panne (
     id_moto INT NOT NULL,
     date_debut DATETIME NOT NULL,
     date_fin DATETIME,
-    FOREIGN KEY (id_moto) REFERENCES moto(id)
+    FOREIGN KEY (id_moto) REFERENCES motos(id)
 );
 
 CREATE TABLE config_salaire (
@@ -55,5 +56,5 @@ CREATE TABLE versement_min (
     montant_versement_min DECIMAL(12,2) NOT NULL,
     date_modification DATE NOT NULL,
     UNIQUE (id_moto, date_modification),
-    FOREIGN KEY (id_moto) REFERENCES moto(id)
+    FOREIGN KEY (id_moto) REFERENCES motos(id)
 );

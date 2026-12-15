@@ -8,10 +8,10 @@ SELECT
     SUM(z.distance_km * 2) AS kilometres_effectues,
     SUM(t.frais_livraison) AS montant_recette,
     SUM(t.montant_carburant) AS montant_carburant
-FROM tournee t
-JOIN moto m ON t.id_moto = m.id
-JOIN livreur l ON t.id_livreur = l.id
-JOIN zone z ON t.id_zone = z.id
+FROM tournees t
+JOIN motos m ON t.id_moto = m.id
+JOIN livreurs l ON t.id_livreur = l.id
+JOIN zones z ON t.id_zone = z.id
 GROUP BY
     DATE(t.date_debut),
     m.id,
@@ -23,7 +23,6 @@ ORDER BY
     jour,
     moto,
     livreur;
-
 
 -- Total du montant bénéfice par moto
 SELECT
@@ -39,8 +38,6 @@ GROUP BY
     m.immatriculation
 ORDER BY
     total_benefice DESC;
-
-
 
 -- Total du montant bénéfice par jour
 SELECT
@@ -69,10 +66,10 @@ CREATE OR REPLACE VIEW tournees_classees AS (
             PARTITION BY DATE(t.date_debut)
             ORDER BY (t.frais_livraison - t.montant_carburant) DESC
         ) AS rang
-    FROM tournee t
-    JOIN moto m ON t.id_moto = m.id
-    JOIN livreur l ON t.id_livreur = l.id
-    JOIN zone z ON t.id_zone = z.id
+    FROM tournees t
+    JOIN motos m ON t.id_moto = m.id
+    JOIN livreurs l ON t.id_livreur = l.id
+    JOIN zones z ON t.id_zone = z.id
 );
 
 SELECT
