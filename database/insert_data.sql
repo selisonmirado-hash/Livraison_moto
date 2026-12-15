@@ -1,20 +1,20 @@
 USE livraison;
 
-INSERT INTO livreur (nom, prenom) VALUES
+INSERT INTO livreurs (nom, prenom) VALUES
 ('Rakoto', 'Jean'),
 ('Randria', 'Mamy'),
 ('Rabe', 'Hery'),
 ('Andriamampianina', 'Fanja');
 
 
-INSERT INTO moto (immatriculation) VALUES
+INSERT INTO motos (immatriculation) VALUES
 ('1234 TBA'),
 ('5678 TBD'),
 ('9012 TBE'),
 ('3456 TBF');
 
 
-INSERT INTO zone (depot_depart, zone_livraison, distance_km) VALUES
+INSERT INTO zones (depot_depart, zone_livraison, distance_km) VALUES
 ('Soarano', 'Analakely', 1.80),
 ('Soarano', 'Ivandry', 6.50),
 ('Soarano', 'Behoririka', 1.20),
@@ -34,13 +34,13 @@ INSERT INTO versement_min (id_moto, montant_versement_min, date_modification) VA
 (1, 28000.00, '2026-11-01');
 
 
-INSERT INTO panne (id_moto, date_debut, date_fin) VALUES
+INSERT INTO pannes (id_moto, date_debut, date_fin) VALUES
 (2, '2026-10-29 14:30:00', '2026-11-03 10:00:00'), 
 (1, '2026-10-12 09:00:00', '2026-10-12 17:30:00'),
 (4, '2026-11-15 08:15:00', NULL);                 
 
 
-INSERT INTO tournee (id_livreur, id_moto, id_zone, date_debut, date_fin, frais_livraison, montant_carburant) VALUES
+INSERT INTO tournees (id_livreur, id_moto, id_zone, date_debut, date_fin, frais_livraison, montant_carburant) VALUES
 
 (1, 1, 1, '2026-10-05 08:00:00', '2026-10-05 09:15:00', 18000.00, 4000.00),
 (1, 1, 3, '2026-10-05 09:30:00', '2026-10-05 10:45:00', 15000.00, 3000.00),
